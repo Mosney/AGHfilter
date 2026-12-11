@@ -87,3 +87,27 @@
 ||sec.intl.miui.com
 #||app.xiaomi.com
 ||installer.xiaomi.com
+# === 国产安卓手机运营商 DM / 自注册 & 厂商隐私遥测 ===
+# 中国联通 SystemHelper (com.mobiletools.systemhelper)
+||dm.wo.com.cn
+# 中国移动 DM / RegService (含 a/b/auc/iot 子域名)
+||fxltsbl.com
+# 中国电信自注册 & 天翼终端管理 (DM)
+||zzhc.vnet.cn
+||typdm.tydevice.com
+# 小米 / HyperOS 安全反诈与遥测
+||fraud-detection.engine.miui.com
+||flash.sec.miui.com
+||port.sec.miui.com
+||tracking.miui.com
+||data.mistat.xiaomi.com
+# vivo / iQOO 埋点与广告日志
+||stsdk.vivo.com.cn
+||*ort-stsdk.vivo.com.cn
+||adlog.vivo.com.cn
+# OPPO / 一加 / realme (Heytap) 统计与日志
+||metrics.heytap.com
+||log.heytap.com
+# 华为 / HarmonyOS 遥测与日志
+||metrics.data.hicloud.com
+||logservice.hicloud.com
